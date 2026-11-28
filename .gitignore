@@ -180,3 +180,10 @@ cython_debug/
 .cursorignore
 .cursorindexingignore
 data/*.csv
+# Project-specific
+.streamlit/secrets.toml
+.vscode/
+.DS_Store
+Thumbs.db
+# The raw dataset is not redistributed; see README for the download link.
+# models/churn_model.joblib IS committed so the app runs without retraining.
