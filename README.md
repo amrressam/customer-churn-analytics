@@ -269,14 +269,11 @@ streamlit run app.py
     or monthly charges outside the range seen in training. (All 7,043 real customers pass validation
     with zero errors; only 2 trigger a warning.)
 
-### Screenshots
+## Screenshots
 
-<!-- Add screenshots to docs/screenshots/ and uncomment:
-![Customer Analytics](docs/screenshots/analytics.png)
-![Churn Prediction](docs/screenshots/prediction.png)
+![Customer analytics dashboard](docs/screenshots/analytics.png)
+![Churn prediction result](docs/screenshots/prediction.png)
 ![SHAP explanation](docs/screenshots/explanation.png)
--->
-_Screenshots to be added._
 
 ## 15. Installation
 
