@@ -271,8 +271,11 @@ streamlit run app.py
 
 ## Screenshots
 
+1. Analytics Dashboard
 ![Customer analytics dashboard](docs/screenshots/analytics.png)
+2. Churn Prediction
 ![Churn prediction result](docs/screenshots/prediction.png)
+3. Model Explainability
 ![SHAP explanation](docs/screenshots/explanation.png)
 
 ## 15. Installation
